@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ghoramara Island Perimeter",
+        "threat": "Mangrove Shoreline Erosion",
+        "area_ha": 14.2,
+        "severity": 91
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.118,
+              21.908
+            ],
+            [
+              88.14,
+              21.908
+            ],
+            [
+              88.14,
+              21.926
+            ],
+            [
+              88.118,
+              21.926
+            ],
+            [
+              88.118,
+              21.908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gosaba South Mangrove Belt",
+        "threat": "Deforestation / Canopy Loss",
+        "area_ha": 12.5,
+        "severity": 84
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.785,
+              22.142
+            ],
+            [
+              88.812,
+              22.142
+            ],
+            [
+              88.812,
+              22.164
+            ],
+            [
+              88.785,
+              22.164
+            ],
+            [
+              88.785,
+              22.142
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

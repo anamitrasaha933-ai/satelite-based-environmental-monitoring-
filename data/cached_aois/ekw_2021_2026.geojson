@@ -1,0 +1,113 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bantala Peri-Urban Fringe",
+        "threat": "Illegal Urban Encroachment",
+        "area_ha": 8.6,
+        "severity": 88
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.435,
+              22.532
+            ],
+            [
+              88.452,
+              22.532
+            ],
+            [
+              88.452,
+              22.544
+            ],
+            [
+              88.435,
+              22.544
+            ],
+            [
+              88.435,
+              22.532
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dhapa Wetland Buffer",
+        "threat": "Wetland & Water Shrinkage",
+        "area_ha": 6.1,
+        "severity": 79
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.412,
+              22.545
+            ],
+            [
+              88.426,
+              22.545
+            ],
+            [
+              88.426,
+              22.556
+            ],
+            [
+              88.412,
+              22.556
+            ],
+            [
+              88.412,
+              22.545
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chowbaga Canal Zone",
+        "threat": "Illegal Urban Encroachment",
+        "area_ha": 3.7,
+        "severity": 72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88.421,
+              22.518
+            ],
+            [
+              88.433,
+              22.518
+            ],
+            [
+              88.433,
+              22.527
+            ],
+            [
+              88.421,
+              22.527
+            ],
+            [
+              88.421,
+              22.518
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
